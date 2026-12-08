@@ -121,6 +121,12 @@ ride-booking-analytics/
 
 **Antaran Adhwaryu**
 
+## Project Link 
+
+
+https://app.powerbi.com/groups/me/reports/f138457e-2435-4b4d-88f6-63e625846d76?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare
+
+
 ---
 
 If you find this project useful, consider giving the repository a star.
